@@ -1,0 +1,267 @@
+{
+  "revision": "9bb27ecf608bc87096d985f44abdd5e7f2389ac2",
+  "tag": "v0.1.17-nightly.20261216.6329",
+  "lockSha256": "f488551d6e4000653a53f87835b53596b3acb33cfa5598c821300e5fd296e1eb",
+  "files": [
+    {
+      "path": "Build-Arco.ps1",
+      "sha256": "dc241bdb004ef60698b9bd02b9065f899f58b8cc439d36ac903dedabdb066b68"
+    },
+    {
+      "path": "apps/web/index.html",
+      "sha256": "42a272844c86df3fed05477f82e676c64c77c8b033f0568847b6cc123f7af9fd"
+    },
+    {
+      "path": "apps/web/public/ARCO-NOTICE.txt",
+      "sha256": "be59902026d8cebdbfd67525ff975eaefcad24e6bcade4ae2fcbc8cc27c72cf4"
+    },
+    {
+      "path": "apps/web/public/arco.svg",
+      "sha256": "c20b4e3106335d33db489630744f900ddc0fb351084fcef538b65069c56e8ca4"
+    },
+    {
+      "path": "apps/web/public/manifest.webmanifest",
+      "sha256": "433ddab7b6017ec38743a522ba4accd108958bf15e815e11efaa13ce2a349f77"
+    },
+    {
+      "path": "apps/web/src/appInit.tsx",
+      "sha256": "c5c3c8e6351df9268f6d7f7e1a8e19bfc2994a9d69c0d819d0cea224e5eb8d94"
+    },
+    {
+      "path": "apps/web/src/branding.ts",
+      "sha256": "26bfefa9a01686249ef41596ed6d83e45037721f4da09504e8f408d64283c481"
+    },
+    {
+      "path": "apps/web/src/components/AppSidebarLayout.tsx",
+      "sha256": "269eb3fe8d373e00788169d29228eea92bd7ceba6d50d5efc5e15158405361b2"
+    },
+    {
+      "path": "apps/web/src/components/ArcoComposerLink.ts",
+      "sha256": "f02bda1e5c8f3bfca4ef6565fd7653b141f83af2cf09dda3c0f54c2acd9a1786"
+    },
+    {
+      "path": "apps/web/src/components/ArcoMenuBar.tsx",
+      "sha256": "f770d86e213aa0a41e319db0e8513dbfdf8e72d57f08be03a9d0b111f9e1ab42"
+    },
+    {
+      "path": "apps/web/src/components/ArcoMenuBarWorkspace.tsx",
+      "sha256": "d5e21101f8abb43a13a99f81a561932c35ff9d53258bee12c058bbb5257cd455"
+    },
+    {
+      "path": "apps/web/src/components/BranchToolbar.tsx",
+      "sha256": "0c0bf6d113eb5708ab25328e2370fc631c763c9befe3c3d583a1626c1acd51fe"
+    },
+    {
+      "path": "apps/web/src/components/ChatView.tsx",
+      "sha256": "3be9677751a1b2c63427dc307b47070acd5dbff90d1a9988490e78865447fba7"
+    },
+    {
+      "path": "apps/web/src/components/CommandPalette.tsx",
+      "sha256": "acacb3bce137bccce9acb370a9ccc62c652c1382d6226bac68c2287bafb8dac5"
+    },
+    {
+      "path": "apps/web/src/components/ComposerContextPermissions.tsx",
+      "sha256": "4fa37f40dea4eb27a26e06b91525c756c6d37bed184d03f8bf18545084a8d6eb"
+    },
+    {
+      "path": "apps/web/src/components/ComposerPromptEditorTiptap.input.browser.test.tsx",
+      "sha256": "e116cca6166343be9bd89857ffd13c201ffb358a3e7184d80cd5f71559993f3c"
+    },
+    {
+      "path": "apps/web/src/components/ComposerPromptEditorTiptap.tsx",
+      "sha256": "469d54edf9054afd3f40cabc5c400b854a92f140043c8d1cf2c1c708a8ae0a77"
+    },
+    {
+      "path": "apps/web/src/components/DiffPanel.tsx",
+      "sha256": "fd5fa1a67b910e29f57629d951934381cf26f14c33a45f293fdc2a51576f53e9"
+    },
+    {
+      "path": "apps/web/src/components/Sidebar.browser.test.tsx",
+      "sha256": "b9c14d1e72f6b140b0f2296616f04b8663d84c4f3f31621e053d2d03bb415308"
+    },
+    {
+      "path": "apps/web/src/components/Sidebar.logic.test.ts",
+      "sha256": "855b0e08cdc513bbb93ce3490b4483f9e2e9f7706b7ab4b903bc8a3ecd69c548"
+    },
+    {
+      "path": "apps/web/src/components/Sidebar.search.browser.test.tsx",
+      "sha256": "e54cacdc791c1bf8932ef5008e3b0304f95808350767c5905d760338c148fd3c"
+    },
+    {
+      "path": "apps/web/src/components/Sidebar.tsx",
+      "sha256": "49d1feb8ce42085eaf3b3c62d04e60f7d1d9c7318c5e031ca808f08dfe6f4f1a"
+    },
+    {
+      "path": "apps/web/src/components/T3AppIcon.tsx",
+      "sha256": "7a528d6d8395d77ab4b50221dadd69310d25ebbd81405421961a6c16e9409a17"
+    },
+    {
+      "path": "apps/web/src/components/T3Wordmark.tsx",
+      "sha256": "0393a7288724511e3741dec38a3a025e871807cc76584cdde8848a89530798af"
+    },
+    {
+      "path": "apps/web/src/components/arco-transcript.css",
+      "sha256": "d9f75e4552cbbd735de4db3157578f244735e336999f7f6a08f379d0667e2932"
+    },
+    {
+      "path": "apps/web/src/components/arco-window.css",
+      "sha256": "b56ffec08eb3ba13343640c2d16365736086d1f7a3ee9ff6a95c51ae4e0236dd"
+    },
+    {
+      "path": "apps/web/src/components/chat/ArcoComposerContext.browser.test.tsx",
+      "sha256": "dfeb575df30c1714bd0e673ade7ef20ad82da3485267b3431de188ab497cf8b1"
+    },
+    {
+      "path": "apps/web/src/components/chat/ArcoComposerContext.tsx",
+      "sha256": "01e6ae808e5a6993ba8997d066e89b89f980e9de6facccf618054c840677cafb"
+    },
+    {
+      "path": "apps/web/src/components/chat/ArcoThreadTools.tsx",
+      "sha256": "e0ea9a6d1eaa2252bb30c1f96b29a75e668db7324bb9aa1a9a81fcd25f723711"
+    },
+    {
+      "path": "apps/web/src/components/chat/ChatCanvas.tsx",
+      "sha256": "f451158551a5b4a9e3d7490e24a8abb4fbd232e85e4fa6fba88a608a364d00ca"
+    },
+    {
+      "path": "apps/web/src/components/chat/ChatComposer.tsx",
+      "sha256": "4c7648f4df34d378625347cc5d2e4666f9465632670221aa06120daa0b22dc26"
+    },
+    {
+      "path": "apps/web/src/components/chat/ChatHeader.tsx",
+      "sha256": "675e21e9ea4849073291262f4a010b1fccc9de07e9ed2e55d62d943aa111221b"
+    },
+    {
+      "path": "apps/web/src/components/chat/ChatRightPanel.tsx",
+      "sha256": "2335d182631b6c1da35f3a50c40d65e2a8c3169e033b828940db05d259536946"
+    },
+    {
+      "path": "apps/web/src/components/chat/ComposerAttachmentStrip.tsx",
+      "sha256": "1c1fe71ae0289477b505ef9092138d6aa95bc143ff9891d083ac94ecc62103e6"
+    },
+    {
+      "path": "apps/web/src/components/chat/ComposerPrimaryActions.tsx",
+      "sha256": "f904b0494b1d8ebfaa237c33065429d816abecd120d1209eadf548a83d1d6ead"
+    },
+    {
+      "path": "apps/web/src/components/chat/DraftHeroHeadline.tsx",
+      "sha256": "d34908d32ed201dd95feb9760430da62ab6b52d447f1d1b416a45357c76e5de5"
+    },
+    {
+      "path": "apps/web/src/components/chat/MessagesTimeline.browser.test.tsx",
+      "sha256": "5827789aa43dd59f80445a07192fcf71beb63a21af8ec76a257fb71f30128ac6"
+    },
+    {
+      "path": "apps/web/src/components/chat/MessagesTimeline.tsx",
+      "sha256": "30527c0167dc5049d2278e44539f21cc72486fbceb50a24ebabce5b86547e396"
+    },
+    {
+      "path": "apps/web/src/components/chat/PanelLayoutControls.tsx",
+      "sha256": "6074804611af39079f458ed79adc13c5c1b9894933519381767ad48c91c69768"
+    },
+    {
+      "path": "apps/web/src/components/chat/QueuedRunsControl.browser.test.tsx",
+      "sha256": "38ce761f23f3622bdca263867b4f1a0f4d91cc6c34269fe27e959a1c167f9385"
+    },
+    {
+      "path": "apps/web/src/components/chat/QueuedRunsControl.tsx",
+      "sha256": "084206b374948393e812fabc5f4bc95c5077054c74665373bfe8c1153775382f"
+    },
+    {
+      "path": "apps/web/src/components/chat/TimelineAssistantRows.tsx",
+      "sha256": "e536387a9858bbb7316b5eee2b2ec0df3f74075b88881c0e54f3ca680abaab32"
+    },
+    {
+      "path": "apps/web/src/components/chat/TimelineUserMessageRow.tsx",
+      "sha256": "0e13eb405a9561b96d433504377aa2d9677dd5aca29ed45b77e52a5bb0bf6248"
+    },
+    {
+      "path": "apps/web/src/components/chat/TimelineV2EventRow.tsx",
+      "sha256": "4d6097e66efd7b89052ca22db3526cb5d233c5db3a83ba997427f3389eb18385"
+    },
+    {
+      "path": "apps/web/src/components/chat/TimelineWorkEntryRow.tsx",
+      "sha256": "2edac2bb343bf79a33fba3798413556388e94cf9cb01b71844c560c94a5ce9eb"
+    },
+    {
+      "path": "apps/web/src/components/chat/TimelineWorkGroupRows.tsx",
+      "sha256": "a2d6edd85e7a1c4df64aca579ad3f4a0402137a8a861fc4bef26d053e2436d6b"
+    },
+    {
+      "path": "apps/web/src/components/chat/WorkLog.tsx",
+      "sha256": "dfd2d0b3be2b70dd32547d74d2b7e737316be82625cb2160c6fcf381535a95ca"
+    },
+    {
+      "path": "apps/web/src/components/chat/canvasStore.ts",
+      "sha256": "5fdcc2b80e3ce1b3b10e85f913612cfe62b9a304f0f12d5a93292b461fadeab0"
+    },
+    {
+      "path": "apps/web/src/components/chat/timelineRowContext.ts",
+      "sha256": "0d8f765d92a0e2d349f183b851ca2f7de9864f60671f3b4c9302f56b4c8c7782"
+    },
+    {
+      "path": "apps/web/src/components/chat/useComposerSend.ts",
+      "sha256": "5551d7de8ac47e62dd83a936978339bf95c729219d10bf8d919bc1bfa1d256b7"
+    },
+    {
+      "path": "apps/web/src/components/chat/useTimelineFollow.ts",
+      "sha256": "c4f2257a21cb11004db95cd18905d0e2c3f6af636b81497aa68db2e55e2ec43c"
+    },
+    {
+      "path": "apps/web/src/components/device/deviceModels.ts",
+      "sha256": "95771d109e8d40f38a264ee82d5b2ee15ea4f3d74336240a7a4905ec6389d5da"
+    },
+    {
+      "path": "apps/web/src/components/diffs/AnnotatableCodeView.tsx",
+      "sha256": "d9959a9a17b25d9db2b5bf9892b3928385ffc0c488f6f9bcb2cc16b55ef03ab9"
+    },
+    {
+      "path": "apps/web/src/components/diffs/StyledDiffCodeView.tsx",
+      "sha256": "becced27f1c66a11df3ff3171647a5357fb83baae66eb2396315808002b5655d"
+    },
+    {
+      "path": "apps/web/src/components/sidebar/SidebarChrome.tsx",
+      "sha256": "89fc43c5fb2e5e187ca7f16a5c3bb3c3a613a9897afabeda791850087ef03751"
+    },
+    {
+      "path": "apps/web/src/components/sidebar/SidebarProjectFolderHeader.tsx",
+      "sha256": "5cce25f282fd0b42c96dbceef9ea34d77648b394b2c93c9a140647d242e36826"
+    },
+    {
+      "path": "apps/web/src/components/sidebar/SidebarThreadHeader.tsx",
+      "sha256": "f02be16de57f38882eb2df554bdc1dfdec9b232d5ae9a092a9bee78551703074"
+    },
+    {
+      "path": "apps/web/src/components/sidebar/SidebarThreadRow.tsx",
+      "sha256": "94fda55087de741246a477d56fb9d2ef6b8f3ab0f6b7899f35a84d8df7c28241"
+    },
+    {
+      "path": "apps/web/src/components/sidebar/agentFilters.ts",
+      "sha256": "6b9dcc21c7fa9e73287022546e2b2fa9d7c3fa384a59dd6e300a5b9bc1ff543c"
+    },
+    {
+      "path": "apps/web/src/components/sidebar/arco-sidebar.css",
+      "sha256": "cb442ac5af3164c3aaf5d19088d41e8126bfd8733d383670af799d0540d16aa8"
+    },
+    {
+      "path": "apps/web/src/components/threadSidebarWidth.ts",
+      "sha256": "9f65c2adc7b314c9cf433fa508c11f1f19516edc307aad086a0aa105f646079c"
+    },
+    {
+      "path": "apps/web/src/components/ui/command.tsx",
+      "sha256": "14a0e6a0a2cb495b25dc0b87e52de687af4d45e0ebb3d1b8353e201a132ec8dc"
+    },
+    {
+      "path": "apps/web/src/components/ui/sidebar.tsx",
+      "sha256": "95b3ba378e7565f04c565e24f0e6015d172ffdcacee8f4b3c1ca104d48d5cf3f"
+    },
+    {
+      "path": "apps/web/src/hooks/usePreviewPanelInlineSize.ts",
+      "sha256": "70ded87efbd25e604c18286bdf6500183cf7db39583b2f75475f26c81df14319"
+    },
+    {
+      "path": "apps/web/vite.config.ts",
+      "sha256": "be11ff1b09da875266cf71a52b5740af1525600e5efbaa05fa23a486a0e88031"
+    }
+  ]
+}

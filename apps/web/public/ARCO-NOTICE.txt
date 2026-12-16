@@ -1,0 +1,10 @@
+Arco is an unofficial custom renderer for T3 Code.
+It is not affiliated with or endorsed by T3 Tools, Inc., Cursor or xAI.
+
+Source: https://github.com/pingdotgg/t3code
+Base: v0.1.17-nightly.20261216.6329 / 9bb27ecf608bc87096d985f44abdd5e7f2389ac2
+T3 Code source copyright (c) 2026 T3 Tools Inc. See LICENSE.txt (MIT) and third-party-licenses.json.
+Arco modifications copyright (c) 2026 Arco contributors, under the same MIT license.
+No trademark rights are granted. Third-party dependencies and media have their own terms.
+This renderer runs with the connected host's permissions. Load only builds you trust.
+The source license does not authorize redistribution of a compiled third-party bundle.

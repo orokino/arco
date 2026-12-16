@@ -1,0 +1,358 @@
+/* Windows Agents sidebar. Keep the T3 tree, drag hit targets, and auth-aware
+   row controls; only compact the one-line variant, never the details layout. */
+html.dark:not([data-theme-id]):not([data-high-contrast="true"]) [data-app-sidebar] {
+  /* Stock T3 sets an independent black palette at this boundary. Use Arco's
+     inherited desktop tokens instead, leaving light and custom palettes intact. */
+  --sidebar: inherit;
+  --sidebar-foreground: inherit;
+  --sidebar-muted-foreground: inherit;
+  --sidebar-border: inherit;
+  --sidebar-row-hover: var(--sidebar-accent);
+  --sidebar-row-active: var(--sidebar-accent);
+  --secondary-label: var(--sidebar-muted-foreground);
+  --surface-grain: none;
+  --arco-sidebar-label: #b9b9b9;
+  --arco-sidebar-section-label: #9e9e9e;
+  --arco-sidebar-active-label: #f5f5f5;
+}
+
+/* Match Windows' compact desktop labels without changing custom T3 typography. */
+html:has([data-arco-ui="menubar"]):not([style*="--font-sans:"])
+  :is(
+    [data-arco-ui="sidebar-toolbar"],
+    [data-arco-ui="sidebar-actions"],
+    [data-arco-ui="sidebar-content"],
+    [data-arco-ui="sidebar-footer"],
+    [data-arco-ui="sidebar-popup"]
+  ) {
+  font-family: "Segoe UI", var(--font-sans);
+}
+
+[data-arco-ui="sidebar-toolbar"],
+[data-arco-ui="sidebar-actions"],
+[data-arco-ui="sidebar-content"],
+[data-arco-ui="sidebar-footer"] {
+  --arco-icon: color-mix(in srgb, var(--sidebar-foreground) 70%, var(--sidebar-muted-foreground));
+  color: var(--arco-sidebar-label, var(--sidebar-foreground));
+  font-size: 0.8125rem;
+  font-weight: 400;
+  line-height: 1.385;
+}
+
+[data-arco-ui="sidebar-toolbar"] {
+  position: relative;
+  display: flex;
+  align-items: center;
+  flex: none;
+  gap: 6px;
+  height: 44px;
+  padding-inline: 12px;
+  color: var(--arco-icon);
+}
+
+@media (min-width: 48rem) {
+  /* AppSidebarLayout overlays its real panel toggle in the first slot. */
+  [data-arco-ui="sidebar-toolbar"] {
+    padding-inline-start: max(46px, calc(var(--workspace-controls-left) + 34px));
+  }
+}
+
+[data-arco-ui="history"] {
+  margin-inline-start: auto;
+  gap: 6px;
+  position: relative;
+}
+
+[data-arco-ui="history"] button,
+[data-arco-ui="palette-button"],
+[data-arco-ui="sidebar-toolbar"] [data-slot="sidebar-trigger"],
+[data-arco-ui="utility"] [data-arco-ui="options"] {
+  width: 28px;
+  height: 28px;
+  color: var(--arco-icon);
+  border-radius: 7px;
+}
+
+[data-arco-ui="options"] svg,
+[data-arco-ui="history"] svg,
+[data-arco-ui="palette-button"] svg,
+[data-arco-ui="search"] > svg,
+[data-arco-ui="section"] svg,
+[data-arco-ui="folder-icon"],
+[data-arco-ui="action"] svg {
+  color: var(--arco-icon);
+  stroke-width: 1.55;
+}
+
+[data-arco-ui="utility"] [data-arco-ui="options"] svg {
+  width: 13px;
+  height: 13px;
+  stroke-width: 1.35;
+}
+
+[data-arco-ui="section"] [data-size="icon"] svg {
+  width: 14px;
+  height: 14px;
+  stroke-width: 1.35;
+}
+
+[data-arco-ui="palette-button"] {
+  -webkit-app-region: no-drag;
+}
+
+[data-arco-ui="search"] {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  height: 30px;
+  margin-top: 6px;
+  padding-inline: 8px;
+  border-radius: 7px;
+  background: var(--sidebar-accent, var(--sidebar-row-hover));
+}
+
+[data-arco-ui="search"]:has(:focus-visible) {
+  outline: 1px solid var(--ring);
+}
+
+[data-arco-ui="sidebar-actions"] {
+  padding: 0 8px;
+}
+
+[data-arco-ui="actions"] {
+  container: arco-actions / inline-size;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+[data-arco-ui="action"],
+[data-arco-ui="folder"] [data-project-folder],
+[data-arco-ui="sidebar-content"] [data-arco-compact] {
+  height: 32px;
+  padding: 0 10px;
+  gap: 10px;
+  border-radius: 8px;
+  font-size: 0.875rem;
+  line-height: inherit;
+  font-weight: 400;
+  color: var(--arco-sidebar-label, var(--sidebar-foreground));
+}
+
+[data-arco-ui="action"]:is(:hover, [data-active="true"]),
+[data-arco-ui="folder"] [data-project-folder]:hover,
+[data-arco-ui="sidebar-content"] [data-arco-compact]:is(:hover, [aria-current]) {
+  color: var(--arco-sidebar-active-label, var(--sidebar-accent-foreground, var(--foreground)));
+  background: var(--sidebar-accent, var(--sidebar-row-active));
+}
+
+[data-arco-ui="action"][data-active="true"] {
+  font-weight: 400;
+}
+
+[data-arco-ui="action"] > span {
+  white-space: nowrap;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+[data-arco-ui="action"] kbd {
+  margin-inline-start: auto;
+  padding: 1px 8px;
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--sidebar-foreground) 12%, transparent);
+  font: inherit;
+  font-size: 0.75rem;
+  visibility: hidden;
+}
+
+/* A hidden keyboard hint must not take a line away from the action label. */
+@container arco-actions (max-width: 13.75rem) {
+  [data-arco-ui="action"] kbd {
+    display: none;
+  }
+}
+
+[data-arco-ui="action"]:is(:hover, :focus-visible) kbd {
+  visibility: visible;
+}
+
+[data-arco-ui="sidebar-groups"] {
+  padding-inline: 8px;
+}
+
+[data-arco-ui="sidebar-tree"] {
+  gap: 1px;
+}
+
+[data-arco-ui="sidebar-tree"] > [data-testid="sidebar-pinned-header"],
+[data-arco-ui="sidebar-tree"] > [data-testid="sidebar-pinned-divider"] {
+  margin-bottom: -2px;
+}
+
+[data-arco-ui="section"] {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  height: 29px;
+  margin: 14px 0 2px;
+  padding-inline: 10px 2px;
+  color: var(--arco-sidebar-section-label, var(--sidebar-muted-foreground));
+}
+
+[data-arco-ui="section"] + [data-arco-ui="section"],
+[data-arco-ui="folder"] + [data-arco-ui="section"],
+[data-arco-ui="sidebar-tree"] [data-thread-item] + [data-arco-ui="section"] {
+  margin-top: 16px;
+}
+
+[data-arco-ui="section-label"] {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  flex: 1;
+  height: 100%;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+[data-arco-ui="section-label"][aria-expanded="false"] svg {
+  transform: rotate(-90deg);
+}
+
+@media (pointer: fine) {
+  [data-arco-ui="section"]:not(:hover, :focus-within)
+    :is(
+      [data-arco-ui="project-scope"]:not([data-filtered]),
+      [data-arco-ui="section-label"][aria-expanded="true"] svg
+    ) {
+    opacity: 0;
+  }
+}
+
+[data-arco-ui="folder"] [data-arco-ui="folder-name"] {
+  font-size: inherit;
+  color: inherit;
+}
+
+[data-arco-ui="folder-empty"] {
+  padding-inline: 36px 10px;
+  font-size: 0.875rem;
+  line-height: 32px;
+  color: var(--sidebar-muted-foreground);
+}
+
+[data-arco-ui="folder-empty"] + [data-arco-ui="folder"],
+[data-arco-ui="sidebar-tree"] [data-thread-item] + [data-arco-ui="folder"] {
+  margin-top: 14px;
+}
+
+[data-arco-ui="sidebar-content"] [data-arco-compact] [data-arco-ui="thread-title"] {
+  color: inherit;
+  font: inherit;
+}
+
+[data-arco-ui="thread-dot"] {
+  width: 6px;
+  height: 6px;
+  flex: none;
+  border-radius: 50%;
+  margin-inline: 5px;
+  background: color-mix(in srgb, currentColor 20%, transparent);
+}
+
+[data-arco-status="unread"] [data-arco-ui="thread-dot"] {
+  background: var(--success);
+}
+[data-arco-status="working"] [data-arco-ui="thread-dot"],
+[data-arco-status="preparing"] [data-arco-ui="thread-dot"] {
+  background: var(--info);
+}
+[data-arco-status="approval"] [data-arco-ui="thread-dot"],
+[data-arco-status="action"] [data-arco-ui="thread-dot"],
+[data-arco-status="request"] [data-arco-ui="thread-dot"],
+[data-arco-status="limited"] [data-arco-ui="thread-dot"],
+[data-arco-status="input"] [data-arco-ui="thread-dot"] {
+  background: var(--warning);
+}
+[data-arco-status="failed"] [data-arco-ui="thread-dot"] {
+  background: var(--error);
+}
+
+[data-arco-ui="pin"] {
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+  color: var(--arco-icon);
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+[data-arco-ui="pin"]:hover {
+  background: color-mix(in srgb, currentColor 10%, transparent);
+}
+
+@media (pointer: fine) {
+  [data-arco-compact]:not(:hover, :focus-within) [data-arco-ui="pin"] {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+  }
+}
+
+[data-arco-ui="sidebar-footer"] {
+  padding: 0 12px 10px 8px;
+}
+
+[data-arco-ui="utility"] {
+  min-height: 32px;
+  -webkit-app-region: no-drag;
+}
+
+[data-arco-ui="workspace"] {
+  padding-inline: 6px;
+  color: var(--arco-sidebar-label, var(--sidebar-foreground));
+  font-size: 0.875rem;
+  font-weight: 400;
+  gap: 8px;
+}
+
+[data-arco-ui="avatar"] {
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  flex: none;
+  border-radius: 50%;
+  color: white;
+  background: #e33873;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+[data-arco-ui="sidebar-popup"] {
+  border-radius: 14px;
+}
+
+[data-arco-ui="sidebar-popup"] [role^="menuitem"] {
+  min-height: 30px;
+  border-radius: 8px;
+  font-size: 0.8125rem;
+}
+
+[data-arco-ui="search"] input[type="search"]::-webkit-search-cancel-button {
+  display: none;
+}
+
+@media (pointer: coarse) {
+  [data-arco-ui="action"],
+  [data-arco-ui="folder"] [data-project-folder],
+  [data-arco-ui="sidebar-content"] [data-arco-compact],
+  [data-arco-ui="section"] {
+    min-height: 40px;
+  }
+}
